@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rakazo</string>
+    <string name="sign_in_title">Rakazo</string>
+    <string name="sign_in_subtitle">AI teammates you actually own</string>
+    <string name="demo_account_cta">Sign in with Demo Account</string>
+    <string name="choose_chat_placeholder">Choose a chat</string>
+    <string name="empty_inbox_title">No teammates in this Space</string>
+    <string name="empty_inbox_subtitle">Create a bot or start from a template to give your first AI teammate a job.</string>
+    <string name="empty_activity_title">Quiet for now</string>
+    <string name="empty_activity_subtitle">Active bot runs, scheduled routines, and pending approvals appear here.</string>
+    <string name="empty_pages_title">No pages yet</string>
+    <string name="empty_pages_subtitle">Ask any bot to build a dashboard, report, or doc and it will appear here.</string>
+    <string name="empty_board_title">No tickets on this board</string>
+    <string name="empty_board_subtitle">Track work across bots or create a ticket to get started.</string>
+</resources>
